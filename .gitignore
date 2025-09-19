@@ -154,6 +154,10 @@ cython_debug/
 *.tar.gz
 *.rar
 *.7z
+*.txt
+
+# Specific large files
+household_power_consumption.txt
 
 # Model files
 *.model
